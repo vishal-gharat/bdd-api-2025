@@ -1,0 +1,85 @@
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "accuracy": 25,
+    "name": "Demo Name",
+    "phone_number": "8879113677",
+    "address": "Vashi Navi Mumbai",
+    "website": "https://www.google.com",
+    "language": "English",
+    "types": [
+        "shoes",
+        "keys"
+    ],
+    "location": {
+        "lat": -78.789654,
+        "lng": 90.21546
+    }
+}
+HTTP/1.1 200 OK
+Date: Wed, 08 Oct 2025 09:49:45 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 194
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "status": "OK",
+    "place_id": "b21f4e4303828c6372f78fc64ba63c73",
+    "scope": "APP",
+    "reference": "e1acdfd3f18349f7f4cdab49b1a2dd4ce1acdfd3f18349f7f4cdab49b1a2dd4c",
+    "id": "e1acdfd3f18349f7f4cdab49b1a2dd4c"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/maps/api/place/get/json?key=qaclick123&place_id=b21f4e4303828c6372f78fc64ba63c73
+Proxy:			<none>
+Request params:	<none>
+Query params:	key=qaclick123
+				place_id=b21f4e4303828c6372f78fc64ba63c73
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Wed, 08 Oct 2025 09:49:46 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: POST
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With
+Content-Length: 233
+Keep-Alive: timeout=5, max=99
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+
+{
+    "location": {
+        "latitude": "-78.789654",
+        "longitude": "90.21546"
+    },
+    "accuracy": "25",
+    "name": "Demo Name",
+    "phone_number": "8879113677",
+    "address": "Vashi Navi Mumbai",
+    "types": "shoes,keys",
+    "website": "https://www.google.com",
+    "language": "English"
+}
